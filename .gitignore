@@ -1,0 +1,12 @@
+# Ignore everything in .claude/ by default
+*
+
+# Allow this .gitignore file
+!.gitignore
+
+# Allow the skills and agents directories and all their contents
+!skills/
+!skills/**
+!agents/
+!agents/**
+
